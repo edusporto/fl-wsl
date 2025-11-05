@@ -1,0 +1,11 @@
+# Ignorar cosas pesadas/no necesarias para el FAB
+.venv/
+__pycache__/
+*.pyc
+data/
+artifacts/
+global_model_*.npz
+*.pt
+*.pth
+*.onnx
+*.ipynb

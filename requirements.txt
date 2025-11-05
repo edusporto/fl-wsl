@@ -1,0 +1,19 @@
+# Núcleo Flower (v1.x)
+flwr==1.22.0
+
+# Ciencia de datos / métricas / gráficos
+numpy>=1.26,<3
+pandas>=2.2,<3
+scikit-learn>=1.4,<2
+matplotlib>=3.8,<4
+tqdm>=4.66,<5
+
+# Privacidad diferencial (accountant RDP)
+opacus>=1.4,<2
+
+# Lectura de Excel (ECU_IoHT.xlsx)
+openpyxl>=3.1,<4
+
+# (Dep. de ecosistema; flwr ya arrastra grpc/protobuf, pero las fijamos suaves)
+protobuf>=4.25,<6
+grpcio>=1.60,<2

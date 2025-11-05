@@ -1,0 +1,114 @@
+[92mINFO [0m:      Starting Flower SuperNode
+[92mINFO [0m:      Flower Deployment Runtime: Starting ClientAppIo API on 127.0.0.1:9094
+[92mINFO [0m:      Starting Flower SuperExec
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522]
+[92mINFO [0m:      Received: get_parameters message 275a44283dc561125374071320de93fb8b9061d66b1e3380f30f2ce7b0da3001
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      [flwr-clientapp] Pull `ClientAppInputs` for token 92ee...fa79
+[92mINFO [0m:      [flwr-clientapp] Push `ClientAppOutputs` for token 92ee...fa79
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522]
+[92mINFO [0m:      Sending: get_parameters message
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 1]
+[92mINFO [0m:      Received: train message 5ee85ba0abcf255598953fdeca63bcb09a4438fac8277465daa3d56c55e2a2ce
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      [flwr-clientapp] Pull `ClientAppInputs` for token 78e5...68bb
+[92mINFO [0m:      [flwr-clientapp] Push `ClientAppOutputs` for token 78e5...68bb
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 1]
+[92mINFO [0m:      Sending: train message
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 1]
+[92mINFO [0m:      Received: evaluate message 56186d17a5f106bb5e9257ff3027f0b4ff49711e4ba9f73d1bff4b3b27546ec5
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      [flwr-clientapp] Pull `ClientAppInputs` for token 7f8f...fb7f
+[92mINFO [0m:      [flwr-clientapp] Push `ClientAppOutputs` for token 7f8f...fb7f
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 1]
+[92mINFO [0m:      Sending: evaluate message
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 2]
+[92mINFO [0m:      Received: train message c5fc622fe219a6e4493200a26c7d52e78f6bc890ead70204dc74444953d62f6f
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      [flwr-clientapp] Pull `ClientAppInputs` for token ab51...5c24
+[92mINFO [0m:      [flwr-clientapp] Push `ClientAppOutputs` for token ab51...5c24
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 2]
+[92mINFO [0m:      Sending: train message
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 2]
+[92mINFO [0m:      Received: evaluate message 7757876b7c1c9591c17ee7a98479c96dff4cb0572496a8f17b19a4cf5f2187bd
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      [flwr-clientapp] Pull `ClientAppInputs` for token 4940...5ce2
+[92mINFO [0m:      [flwr-clientapp] Push `ClientAppOutputs` for token 4940...5ce2
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 2]
+[92mINFO [0m:      Sending: evaluate message
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 3]
+[92mINFO [0m:      Received: train message 5296b9206848769d647c819971126fbc8b9abb7fad450090c29f21bfc1f83b95
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      [flwr-clientapp] Pull `ClientAppInputs` for token a5fc...f016
+[92mINFO [0m:      [flwr-clientapp] Push `ClientAppOutputs` for token a5fc...f016
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 3]
+[92mINFO [0m:      Sending: train message
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 3]
+[92mINFO [0m:      Received: evaluate message 7010b5af9a9f6d6e6031c3de635aa0e644cd5fc9bd0bd7a58dc823b0e1e9d0d8
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      [flwr-clientapp] Pull `ClientAppInputs` for token 0e2d...1132
+[92mINFO [0m:      [flwr-clientapp] Push `ClientAppOutputs` for token 0e2d...1132
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 3]
+[92mINFO [0m:      Sending: evaluate message
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 4]
+[92mINFO [0m:      Received: train message b424cf218fca002b865f3247fdbb0227eed1c305585e2d764834937b72bf9950
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      [flwr-clientapp] Pull `ClientAppInputs` for token 5da5...4c04
+[92mINFO [0m:      [flwr-clientapp] Push `ClientAppOutputs` for token 5da5...4c04
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 4]
+[92mINFO [0m:      Sending: train message
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 4]
+[92mINFO [0m:      Received: evaluate message ffa5523307d9a6d5ec8bbfe2ada33917ecc35815d1b048d55bdcc7e0934e5fcd
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      [flwr-clientapp] Pull `ClientAppInputs` for token 6d66...e893
+[92mINFO [0m:      [flwr-clientapp] Push `ClientAppOutputs` for token 6d66...e893
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 4]
+[92mINFO [0m:      Sending: evaluate message
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 5]
+[92mINFO [0m:      Received: train message 4eb2f65e281035f11bc85326aa28bb1c6d15759ed0597a846ca7f8eba98532d3
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      [flwr-clientapp] Pull `ClientAppInputs` for token de8f...e264
+[92mINFO [0m:      [flwr-clientapp] Push `ClientAppOutputs` for token de8f...e264
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 5]
+[92mINFO [0m:      Sending: train message
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 5]
+[92mINFO [0m:      Received: evaluate message dca6178f3844e1439b391c8f55be89f442a2457cd79cf70a3dc3dfbe90fe86db
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      [flwr-clientapp] Pull `ClientAppInputs` for token 3d68...a192
+[92mINFO [0m:      [flwr-clientapp] Push `ClientAppOutputs` for token 3d68...a192
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 5]
+[92mINFO [0m:      Sending: evaluate message
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      SuperNode terminated gracefully.

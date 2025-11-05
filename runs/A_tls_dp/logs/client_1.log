@@ -1,0 +1,106 @@
+[92mINFO [0m:      Starting Flower SuperNode
+[92mINFO [0m:      Flower Deployment Runtime: Starting ClientAppIo API on 127.0.0.1:9095
+[92mINFO [0m:      Starting Flower SuperExec
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 1]
+[92mINFO [0m:      Received: train message 94f03262a90d15b60460e95c72195aa05ac057e29d868857f221ab16ef5246e4
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      [flwr-clientapp] Pull `ClientAppInputs` for token 504d...bc7a
+[92mINFO [0m:      [flwr-clientapp] Push `ClientAppOutputs` for token 504d...bc7a
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 1]
+[92mINFO [0m:      Sending: train message
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 1]
+[92mINFO [0m:      Received: evaluate message fe70f73bcd6af8eb1bd5e14e45901ed14311b5bfb77107444b97d4b670c533e1
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      [flwr-clientapp] Pull `ClientAppInputs` for token 6d6d...608a
+[92mINFO [0m:      [flwr-clientapp] Push `ClientAppOutputs` for token 6d6d...608a
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 1]
+[92mINFO [0m:      Sending: evaluate message
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 2]
+[92mINFO [0m:      Received: train message 986908ec898ee2aad0f133bc96436724a7b0eb142708e4314e1697c29a5a0b09
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      [flwr-clientapp] Pull `ClientAppInputs` for token 79a1...c632
+[92mINFO [0m:      [flwr-clientapp] Push `ClientAppOutputs` for token 79a1...c632
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 2]
+[92mINFO [0m:      Sending: train message
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 2]
+[92mINFO [0m:      Received: evaluate message 328aeb413d87934b861c220e04aa026989655cc70738104005056ae2599e26d0
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      [flwr-clientapp] Pull `ClientAppInputs` for token 2d86...79ea
+[92mINFO [0m:      [flwr-clientapp] Push `ClientAppOutputs` for token 2d86...79ea
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 2]
+[92mINFO [0m:      Sending: evaluate message
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 3]
+[92mINFO [0m:      Received: train message ad5d30a76e0b8c004a411a2b85a069694ee521ace3a32032562cf4541ec55920
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      [flwr-clientapp] Pull `ClientAppInputs` for token caad...0e66
+[92mINFO [0m:      [flwr-clientapp] Push `ClientAppOutputs` for token caad...0e66
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 3]
+[92mINFO [0m:      Sending: train message
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 3]
+[92mINFO [0m:      Received: evaluate message 47c33ca0508da98ee2ffd2e0103a9973f4cd296dd6fbf94315b995bc9fe877d6
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      [flwr-clientapp] Pull `ClientAppInputs` for token edbb...5dd3
+[92mINFO [0m:      [flwr-clientapp] Push `ClientAppOutputs` for token edbb...5dd3
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 3]
+[92mINFO [0m:      Sending: evaluate message
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 4]
+[92mINFO [0m:      Received: train message db2d1837f2a162f3047aad795a87e0076ac14956028cd99908dc23e4d38a5469
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      [flwr-clientapp] Pull `ClientAppInputs` for token 6ba7...d998
+[92mINFO [0m:      [flwr-clientapp] Push `ClientAppOutputs` for token 6ba7...d998
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 4]
+[92mINFO [0m:      Sending: train message
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 4]
+[92mINFO [0m:      Received: evaluate message 7f63029974cd6206db7cebce8727540c89779788da29e46cfbcf641654f85364
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      [flwr-clientapp] Pull `ClientAppInputs` for token 667b...9c70
+[92mINFO [0m:      [flwr-clientapp] Push `ClientAppOutputs` for token 667b...9c70
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 4]
+[92mINFO [0m:      Sending: evaluate message
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 5]
+[92mINFO [0m:      Received: train message 46d96cd44d8e90820b9f9dea9304c689048b3c0627df0a4699609deb7b2d6076
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      [flwr-clientapp] Pull `ClientAppInputs` for token 87b8...b2e7
+[92mINFO [0m:      [flwr-clientapp] Push `ClientAppOutputs` for token 87b8...b2e7
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 5]
+[92mINFO [0m:      Sending: train message
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 5]
+[92mINFO [0m:      Received: evaluate message 9ef44b809cc0fe85e1b9d5dbd8c77bd800c51724952a6cff5b0a74b0c3930257
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      [flwr-clientapp] Pull `ClientAppInputs` for token 8d39...df41
+[92mINFO [0m:      [flwr-clientapp] Push `ClientAppOutputs` for token 8d39...df41
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 11724628420588298522, ROUND 5]
+[92mINFO [0m:      Sending: evaluate message
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      SuperNode terminated gracefully.
+[93mWARNING [0m:   Connection attempt failed, retrying in 0.23 seconds
+[93mWARNING [0m:   Connection attempt failed, retrying in 1.18 seconds

@@ -1,0 +1,173 @@
+[92mINFO [0m:      Starting Flower SuperLink
+[92mINFO [0m:      Flower Deployment Runtime: Starting Control API on 0.0.0.0:9093
+[92mINFO [0m:      Flower Deployment Runtime: Starting ServerAppIo API on 0.0.0.0:9091
+[92mINFO [0m:      Flower Deployment Runtime: Starting Fleet API (gRPC-rere) on 0.0.0.0:9092
+[92mINFO [0m:      Starting Flower SuperExec
+[92mINFO [0m:      [Fleet.CreateNode] Request heartbeat_interval=30.0
+[92mINFO [0m:      [Fleet.CreateNode] Created node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.CreateNode] Request heartbeat_interval=30.0
+[92mINFO [0m:      [Fleet.CreateNode] Created node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      ControlServicer.StartRun
+[92mINFO [0m:      Created run 11724628420588298522
+[92mINFO [0m:      ControlServicer.StreamLogs
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      Start `flwr-serverapp` process
+[92mINFO [0m:      Starting run 11724628420588298522
+[Server DP] Desactivado (noise=0).
+[93mWARNING [0m:   DEPRECATED FEATURE: Passing either `server`, `config`, `strategy` or `client_manager` directly to the ServerApp constructor is deprecated.
+
+            Check the following `FEATURE UPDATE` warning message for the preferred
+            new mechanism to use this feature in Flower.
+        
+[93mWARNING [0m:   FEATURE UPDATE: Pass `ServerApp` arguments wrapped in a `flwr.server.ServerAppComponents` object that gets returned by a function passed as the `server_fn` argument to the `ServerApp` constructor. For example: 
+            ------------------------------------------------------------
+        
+
+        def server_fn(context: Context):
+            server_config = ServerConfig(num_rounds=3)
+            strategy = FedAvg()
+            return ServerAppComponents(
+                strategy=strategy,
+                server_config=server_config,
+        )
+
+        app = ServerApp(server_fn=server_fn)
+
+            ------------------------------------------------------------
+        
+[92mINFO [0m:      Starting Flower ServerApp, config: num_rounds=5, no round_timeout
+[92mINFO [0m:      
+[92mINFO [0m:      [INIT]
+[92mINFO [0m:      Requesting initial parameters from one random client
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=11724628420588298522
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=122d6adf382c2b9cf61bc74d11d53f2a0d589aa0ec74845921810f236de9352e
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PushMessages] Push replies from node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      Received initial parameters from one random client
+[92mINFO [0m:      Starting evaluation of initial global parameters
+[92mINFO [0m:      Evaluation returned no results (`None`)
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 1]
+[92mINFO [0m:      configure_fit: strategy sampled 2 clients (out of 2)
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=11724628420588298522
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=122d6adf382c2b9cf61bc74d11d53f2a0d589aa0ec74845921810f236de9352e
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PushMessages] Push replies from node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PushMessages] Push replies from node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      aggregate_fit: received 2 results and 0 failures
+[92mINFO [0m:      configure_evaluate: strategy sampled 2 clients (out of 2)
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PushMessages] Push replies from node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PushMessages] Push replies from node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      aggregate_evaluate: received 2 results and 0 failures
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 2]
+[92mINFO [0m:      configure_fit: strategy sampled 2 clients (out of 2)
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PushMessages] Push replies from node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PushMessages] Push replies from node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      aggregate_fit: received 2 results and 0 failures
+[92mINFO [0m:      configure_evaluate: strategy sampled 2 clients (out of 2)
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PushMessages] Push replies from node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PushMessages] Push replies from node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      aggregate_evaluate: received 2 results and 0 failures
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 3]
+[92mINFO [0m:      configure_fit: strategy sampled 2 clients (out of 2)
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PushMessages] Push replies from node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PushMessages] Push replies from node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      aggregate_fit: received 2 results and 0 failures
+[92mINFO [0m:      configure_evaluate: strategy sampled 2 clients (out of 2)
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PushMessages] Push replies from node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PushMessages] Push replies from node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      aggregate_evaluate: received 2 results and 0 failures
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 4]
+[92mINFO [0m:      configure_fit: strategy sampled 2 clients (out of 2)
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      ControlServicer.StreamLogs
+[92mINFO [0m:      [Fleet.PushMessages] Push replies from node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PushMessages] Push replies from node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      aggregate_fit: received 2 results and 0 failures
+[92mINFO [0m:      configure_evaluate: strategy sampled 2 clients (out of 2)
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PushMessages] Push replies from node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PushMessages] Push replies from node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      aggregate_evaluate: received 2 results and 0 failures
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 5]
+[92mINFO [0m:      configure_fit: strategy sampled 2 clients (out of 2)
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PushMessages] Push replies from node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PushMessages] Push replies from node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      aggregate_fit: received 2 results and 0 failures
+[92mINFO [0m:      configure_evaluate: strategy sampled 2 clients (out of 2)
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PushMessages] Push replies from node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PushMessages] Push replies from node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      aggregate_evaluate: received 2 results and 0 failures
+[92mINFO [0m:      
+[92mINFO [0m:      [SUMMARY]
+[92mINFO [0m:      Run finished 5 round(s) in 75.96s
+[92mINFO [0m:      	History (loss, distributed):
+[92mINFO [0m:      		round 1: 0.45380910179194284
+[92mINFO [0m:      		round 2: 0.334853016278323
+[92mINFO [0m:      		round 3: 0.3106056223897373
+[92mINFO [0m:      		round 4: 0.2988989131123412
+[92mINFO [0m:      		round 5: 0.30496201854126126
+[92mINFO [0m:      	History (metrics, distributed, evaluate):
+[92mINFO [0m:      	{'accuracy': [(1, 0.8961397058823529),
+[92mINFO [0m:      	              (2, 0.8786764705882353),
+[92mINFO [0m:      	              (3, 0.8759191176470589),
+[92mINFO [0m:      	              (4, 0.8759191176470589),
+[92mINFO [0m:      	              (5, 0.8743872549019608)]}
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      All logs for run ID `11724628420588298522` returned
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.PullMessages] node_id=15904824800689037958
+[92mINFO [0m:      [Fleet.PullMessages] node_id=16591780649247269326
+[92mINFO [0m:      [Fleet.DeleteNode] Delete node_id=16591780649247269326
+[92mINFO [0m:      SuperLink terminated gracefully.

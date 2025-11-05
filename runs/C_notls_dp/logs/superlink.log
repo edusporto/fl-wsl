@@ -1,0 +1,71 @@
+[92mINFO [0m:      Starting Flower SuperLink
+[93mWARNING [0m:   Option `--insecure` was set. Starting insecure HTTP server with unencrypted communication (TLS disabled). Proceed only if you understand the risks.
+[92mINFO [0m:      Flower Deployment Runtime: Starting Control API on 0.0.0.0:9093
+[92mINFO [0m:      Flower Deployment Runtime: Starting ServerAppIo API on 0.0.0.0:9091
+[92mINFO [0m:      Flower Deployment Runtime: Starting Fleet API (gRPC-rere) on 0.0.0.0:9092
+[92mINFO [0m:      Starting Flower SuperExec
+[92mINFO [0m:      [Fleet.CreateNode] Request heartbeat_interval=30.0
+[92mINFO [0m:      [Fleet.CreateNode] Created node_id=14150213379889640987
+[92mINFO [0m:      [Fleet.PullMessages] node_id=14150213379889640987
+[92mINFO [0m:      [Fleet.CreateNode] Request heartbeat_interval=30.0
+[92mINFO [0m:      [Fleet.CreateNode] Created node_id=9190495119741291690
+[92mINFO [0m:      [Fleet.PullMessages] node_id=9190495119741291690
+[92mINFO [0m:      ControlServicer.StartRun
+[92mINFO [0m:      Created run 11270756178703124140
+[92mINFO [0m:      ControlServicer.StreamLogs
+[92mINFO [0m:      [Fleet.PullMessages] node_id=14150213379889640987
+Traceback (most recent call last):
+  File "/home/arkeuz/backups/fl-wsl/.venv/bin/flwr-serverapp", line 3, in <module>
+    from flwr.server.serverapp import flwr_serverapp
+  File "/home/arkeuz/backups/fl-wsl/.venv/lib/python3.12/site-packages/flwr/__init__.py", line 18, in <module>
+    from flwr.common.version import package_version as _package_version
+  File "/home/arkeuz/backups/fl-wsl/.venv/lib/python3.12/site-packages/flwr/common/__init__.py", line 18, in <module>
+    from ..app.error import Error as Error
+  File "/home/arkeuz/backups/fl-wsl/.venv/lib/python3.12/site-packages/flwr/app/__init__.py", line 19, in <module>
+    from flwr.common.context import Context
+  File "/home/arkeuz/backups/fl-wsl/.venv/lib/python3.12/site-packages/flwr/common/context.py", line 20, in <module>
+    from .record import RecordDict
+  File "/home/arkeuz/backups/fl-wsl/.venv/lib/python3.12/site-packages/flwr/common/record/__init__.py", line 19, in <module>
+    from .arrayrecord import ArrayRecord, ParametersRecord
+  File "/home/arkeuz/backups/fl-wsl/.venv/lib/python3.12/site-packages/flwr/common/record/arrayrecord.py", line 31, in <module>
+    from ..logger import log
+  File "/home/arkeuz/backups/fl-wsl/.venv/lib/python3.12/site-packages/flwr/common/logger.py", line 32, in <module>
+    import typer
+  File "/home/arkeuz/backups/fl-wsl/.venv/lib/python3.12/site-packages/typer/__init__.py", line 30, in <module>
+    from .main import Typer as Typer
+  File "/home/arkeuz/backups/fl-wsl/.venv/lib/python3.12/site-packages/typer/main.py", line 18, in <module>
+    from .core import (
+  File "/home/arkeuz/backups/fl-wsl/.venv/lib/python3.12/site-packages/typer/core.py", line 39, in <module>
+    from . import rich_utils
+  File "/home/arkeuz/backups/fl-wsl/.venv/lib/python3.12/site-packages/typer/rich_utils.py", line 17, in <module>
+    from rich.markdown import Markdown
+  File "/home/arkeuz/backups/fl-wsl/.venv/lib/python3.12/site-packages/rich/markdown.py", line 6, in <module>
+    from markdown_it import MarkdownIt
+  File "/home/arkeuz/backups/fl-wsl/.venv/lib/python3.12/site-packages/markdown_it/__init__.py", line 6, in <module>
+    from .main import MarkdownIt
+  File "/home/arkeuz/backups/fl-wsl/.venv/lib/python3.12/site-packages/markdown_it/main.py", line 7, in <module>
+    from . import helpers, presets
+  File "/home/arkeuz/backups/fl-wsl/.venv/lib/python3.12/site-packages/markdown_it/helpers/__init__.py", line 5, in <module>
+    from .parse_link_label import parseLinkLabel
+  File "/home/arkeuz/backups/fl-wsl/.venv/lib/python3.12/site-packages/markdown_it/helpers/parse_link_label.py", line 9, in <module>
+    from markdown_it.rules_inline import StateInline
+  File "/home/arkeuz/backups/fl-wsl/.venv/lib/python3.12/site-packages/markdown_it/rules_inline/__init__.py", line 18, in <module>
+    from . import emphasis, strikethrough
+  File "/home/arkeuz/backups/fl-wsl/.venv/lib/python3.12/site-packages/markdown_it/rules_inline/emphasis.py", line 5, in <module>
+    from .state_inline import Delimiter, StateInline
+  File "/home/arkeuz/backups/fl-wsl/.venv/lib/python3.12/site-packages/markdown_it/rules_inline/state_inline.py", line 8, in <module>
+    from ..ruler import StateBase
+  File "/home/arkeuz/backups/fl-wsl/.venv/lib/python3.12/site-packages/markdown_it/ruler.py", line 75, in <module>
+    class Ruler(Generic[RuleFuncTv]):
+  File "/usr/lib/python3.12/typing.py", line 1108, in _generic_init_subclass
+    tvars = _collect_parameters(cls.__orig_bases__)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/arkeuz/backups/fl-wsl/.venv/lib/python3.12/site-packages/typing_extensions.py", line 3257, in _collect_parameters
+    elif hasattr(t, '__typing_subst__'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/typing.py", line 1186, in __getattr__
+    raise AttributeError(attr)
+          ^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+[92mINFO [0m:      SuperExec terminated gracefully.
+[92mINFO [0m:      SuperLink terminated gracefully.

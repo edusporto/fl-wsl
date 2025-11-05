@@ -1,0 +1,8 @@
+[Privacy Accounting] mode=server
+  rounds = 5
+  q      = 1.000000
+  sigma  = 1.0
+  delta  = 1e-05
+  --> epsilon = 12.3017
+
+[OK] Reporte guardado en: runs/A_tls_dp/privacy.txt
