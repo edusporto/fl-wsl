@@ -5,7 +5,32 @@ build-backend = "hatchling.build"
 [project]
 name = "fl-wsl-medmnist"
 version = "0.3.0"
-dependencies = ["flwr>=1.13.0", "torch", "torchvision", "medmnist"]
+requires-python = ">=3.11"
+dependencies = [
+    # Flower (for federated learning)
+    "flwr==1.22.0",
+    "grpcio==1.76.0",
+    "protobuf==4.25.8",
+
+    # Machine learning libs
+    "torch==2.9.0",
+    "torchvision==0.24.0",
+    "numpy==2.3.4",
+    "pandas==2.3.3",
+    "scikit-learn==1.7.2",
+    "opacus==1.5.4",
+    "medmnist==3.0.2",
+    
+    # Utilities
+    "matplotlib==3.10.7",
+    "openpyxl==3.1.5",
+    "tqdm==4.67.1",
+    "requests==2.32.5",
+
+    # For the on-demand trigger server
+    "fastapi==0.112.0",
+    "uvicorn[standard]==0.30.5",
+]
 
 [tool.hatch.build.targets.wheel]
 packages = ["."]
@@ -18,14 +43,17 @@ version = "0.3.0"
 serverapp = "server_app:app"
 clientapp = "client_app:app"
 
-# Federación local para Deployment Engine
+# Running the stack on Docker
+[tool.flwr.federations.docker-deployment]
+address = "superlink:9093"
+root-certificates = "./certificates/ca.crt"
+
+# Local federation for Deployment Engine
 [tool.flwr.federations.local-deployment]
 address = "127.0.0.1:9093"
 root-certificates = "./certificates/ca.crt"
-#insecure = true
 
-#Federación local insegura
+# Insecure local federation
 [tool.flwr.federations.local-insecure]
 address = "127.0.0.1:9093"
 insecure = true
-

@@ -1,0 +1,162 @@
+version: "3.9"
+
+services:
+  superlink:
+    container_name: superlink
+    build: .
+    # Scenario 4: TLS is ON
+    command: >
+      flower-superlink
+        --ssl-ca-certfile certificates/ca.crt
+        --ssl-certfile certificates/server.pem
+        --ssl-keyfile certificates/server.key
+    volumes:
+      - ./certificates:/app/certificates
+    networks:
+      - fl_network
+
+  client-0:
+    container_name: fl-client-0
+    build: .
+    # Scenario 4: TLS is ON
+    command: >
+      flower-supernode
+        --root-certificates certificates/ca.crt
+        --superlink superlink:9092
+        --clientappio-api-address 0.0.0.0:9094
+        --node-config "partition-id=0"
+    volumes:
+      # Mount certificates for TLS communication.
+      - ./certificates:/app/certificates
+      # Mount data files
+      - ./wustl-ehms-2020.csv:/app/wustl-ehms-2020.csv
+    depends_on:
+      - superlink
+    environment: &client-env
+      - TASK=ids
+      - IOT_DATASET=wustl
+      - WUSTL_PATH=/app/wustl-ehms-2020.csv
+      - IOT_LABEL_MODE=bin
+      - PARTITION=dirichlet
+      - ALPHA=0.3
+      - BATCH_SIZE=256
+      - WORKERS=0
+      - TORCH_THREADS=1
+      - N_CLIENTS=2
+      - COMM_FP16=1
+      - DP_ENABLE=0
+    networks:
+      - fl_network
+
+  client-1:
+    container_name: fl-client-1
+    build: .
+    # Scenario 4: TLS is ON
+    command: >
+      flower-supernode
+        --root-certificates certificates/ca.crt
+        --superlink superlink:9092
+        --clientappio-api-address 0.0.0.0:9095
+        --node-config "partition-id=1"
+    volumes:
+      # Mount certificates for TLS communication
+      - ./certificates:/app/certificates
+      # Mount data files
+      - ./wustl-ehms-2020.csv:/app/wustl-ehms-2020.csv
+    depends_on:
+      - superlink
+    environment: &client-env
+      - TASK=ids
+      - IOT_DATASET=wustl
+      - WUSTL_PATH=/app/wustl-ehms-2020.csv
+      - IOT_LABEL_MODE=bin
+      - PARTITION=dirichlet
+      - ALPHA=0.3
+      - BATCH_SIZE=256
+      - WORKERS=0
+      - TORCH_THREADS=1
+      - N_CLIENTS=2
+      - COMM_FP16=1
+      - DP_ENABLE=0
+    networks:
+      - fl_network
+
+  training-manager:
+    # This service runs an HTTP server that can trigger a training run.
+    # It is similar to the `driver` service below, but only triggers with an HTTP call.
+    build: .
+    container_name: fl-training-manager
+    # Scenario 4: Use 'docker-deployment' for TLS
+    command: uvicorn trigger_server:app --host 0.0.0.0 --port 9537
+    depends_on:
+      - superlink
+    volumes:
+      - ./artifacts:/app/artifacts
+      - ./wustl-ehms-2020.csv:/app/wustl-ehms-2020.csv
+      - ./ECU_IoHT.xlsx:/app/ECU_IoHT.xlsx
+      - ./certificates:/app/certificates # For TLS
+      - .:/app # Mount the whole project to find trigger_server.py
+    ports:
+      - "9537:9537"
+    environment:
+      # --- Task & Dataset Configuration ---
+      - TASK=ids
+      - IOT_DATASET=wustl
+      - WUSTL_PATH=/app/wustl-ehms-2020.csv
+      - IOT_LABEL_MODE=bin
+      # --- FL Run settings ---
+      - NUM_ROUNDS=5
+      - LOCAL_EPOCHS=1
+      - LR=0.001
+      - EVAL_EVERY=1
+      - NUM_SAMPLED_CLIENTS=2
+      # --- DP Configuration ---
+      # Scenario 4: DP is ON
+      - SERVER_DP_CLIP=1.0
+      - SERVER_DP_NOISE=1.0
+    networks:
+      - fl_network
+
+  driver:
+    # The 'driver' service runs the server logic.
+    # It should run after the superlink and clients are ready.
+    # To run training without requiring an HTTP call, do
+    # `docker compose up driver`.
+    build: .
+    container_name: fl-driver
+    # We don't want the driver to start when doing `docker compose up`.
+    # We would like it to start only when specifically asked to.
+    profiles:
+      - donotstart
+    # Scenario 4: Use 'docker-deployment' for TLS
+    command: flwr run . docker-deployment --stream
+    depends_on:
+      - superlink
+    volumes:
+      - ./artifacts:/app/artifacts
+      - ./wustl-ehms-2020.csv:/app/wustl-ehms-2020.csv
+      - ./ECU_IoHT.xlsx:/app/ECU_IoHT.xlsx
+      - ./certificates:/app/certificates # For TLS
+    environment:
+      # --- Task & Dataset Configuration ---
+      - TASK=ids
+      - IOT_DATASET=wustl
+      - WUSTL_PATH=/app/wustl-ehms-2020.csv
+      - IOT_LABEL_MODE=bin
+      # --- Server-specific settings ---
+      - NUM_ROUNDS=5
+      - LOCAL_EPOCHS=1
+      - LR=0.001
+      - EVAL_EVERY=1
+      - NUM_SAMPLED_CLIENTS=2
+      # --- DP Configuration ---
+      # Scenario 4: DP is ON
+      - SERVER_DP_CLIP=1.0
+      - SERVER_DP_NOISE=1.0
+    networks:
+      - fl_network
+
+networks:
+  fl_network:
+    name: fl_network
+    # driver: bridge

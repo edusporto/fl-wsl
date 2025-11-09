@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # === Configuración común ===
-ROOT="/home/arkeuz/backups/fl-wsl"
+ROOT="./backups/fl-wsl"
 cd "$ROOT"
 source .venv/bin/activate
 

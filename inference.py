@@ -10,7 +10,7 @@ def load_ndarrays(path_npz: str):
     return [npz[k] for k in sorted(npz.files, key=lambda s: int(s.split("_")[1]))]
 
 if __name__ == "__main__":
-    path = sys.argv[1] if len(sys.argv)>1 else "artifacts/global_model_round010.npz"
+    path = sys.argv[1] if len(sys.argv)>1 else "artifacts/global_model_round003.npz"
     TASK = os.environ.get("TASK", "vision").lower()
 
     if TASK == "ids":

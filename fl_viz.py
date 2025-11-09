@@ -12,7 +12,7 @@
 # Uso recomendado (ECU multiclase):
 #   export TASK=ids
 #   export IOT_DATASET=ecu
-#   export ECU_PATH=/home/arkeuz/fl-wsl/ECU_IoHT.xlsx
+#   export ECU_PATH=./fl-wsl/ECU_IoHT.xlsx
 #   export ECU_LABEL="Type of attack"
 #   export IOT_LABEL_MODE=multi
 #   python fl_viz.py
@@ -94,9 +94,9 @@ def ensure_outdir(outdir):
 
 
 def get_artifacts():
-    paths = sorted(glob.glob("artifacts/global_model_round*.npz"))
+    paths = sorted(glob.glob(f"artifacts/global_model_round*.npz"))
     if not paths:
-        print("No se encontraron artifacts/global_model_round*.npz", file=sys.stderr)
+        print(f"No se encontraron artifacts/global_model_round*.npz", file=sys.stderr)
     return paths
 
 

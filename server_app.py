@@ -8,7 +8,7 @@
 #  - Agregación de métricas ponderada
 #
 # ENV útiles:
-#   ARTIFACTS_DIR=/home/arkeuz/backups/fl-wsl/artifacts
+#   ARTIFACTS_DIR=./backups/fl-wsl/artifacts
 #   NUM_ROUNDS=5 LOCAL_EPOCHS=1 LR=0.001 EVAL_EVERY=1
 #   NUM_SAMPLED_CLIENTS=2
 #   SERVER_DP_CLIP=1.0 SERVER_DP_NOISE=1.0  (DP ON si NOISE>0)
@@ -59,7 +59,8 @@ NUM_SAMPLED_CLIENTS: int = _env_int("NUM_SAMPLED_CLIENTS", 2)
 SERVER_DP_CLIP: float   = _env_float("SERVER_DP_CLIP", 1.0)  # C
 SERVER_DP_NOISE: float  = _env_float("SERVER_DP_NOISE", 0.0) # σ
 
-ARTIF_DIR: str          = _env_str("ARTIFACTS_DIR", "/home/arkeuz/backups/fl-wsl/artifacts")
+ARTIF_DIR: str          = _env_str("ARTIFACTS_DIR", f"./artifacts")
+# ARTIF_DIR: str          = _env_str("ARTIFACTS_DIR", "./backups/artifacts")
 os.makedirs(ARTIF_DIR, exist_ok=True)
 print(f"[ARTIF_DIR] {ARTIF_DIR}", flush=True)
 
